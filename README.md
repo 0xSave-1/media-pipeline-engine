@@ -1,16 +1,8 @@
-<p align="center">
-  <h1>media-pipeline-engine</h1>
-  <p>Modular Python core for short-form URL normalization, FFmpeg bitrate budgeting, automated QC gates &amp; resilient worker failover.</p>
-</p>
+![0xSave / Media Pipeline Engine](./.github/cover.svg)
 
-<p align="center">
-  <a href="https://github.com/0xSave-1/media-pipeline-engine/actions/workflows/ci.yml"><img src="https://github.com/0xSave-1/media-pipeline-engine/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-  <img src="https://img.shields.io/badge/python-3.11%20|%203.12-161b22?style=flat-square&logo=python&logoColor=3fb950" alt="Python" />
-  <img src="https://img.shields.io/badge/code%20style-ruff-161b22?style=flat-square" alt="Ruff" />
-  <img src="https://img.shields.io/badge/license-MIT-3fb950?style=flat-square" alt="MIT License" />
-</p>
+[Portfolio](https://0xsave-1.github.io/) · [GitHub](https://github.com/0xSave-1) · [Secret scan](https://github.com/0xSave-1/media-pipeline-engine/actions/workflows/secret-scan.yml) · [CI](https://github.com/0xSave-1/media-pipeline-engine/actions/workflows/ci.yml)
 
----
+Python tools for normalizing URLs, planning FFmpeg bitrates, checking video quality and handling worker failover.
 
 ## Architecture
 
